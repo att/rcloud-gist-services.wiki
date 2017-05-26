@@ -7,6 +7,10 @@ the configuration without the need to restart the application by use of the
 If the `refresh` endpoint or the all management endpoints are disabled then
 the application must be restarted.
 
+The management endpoint is protected by Basic Authentication, see the
+[Configuration documentation](./Configuration) to how to configure the security
+around the [Management endpoints](./ManagementAPI).
+
 ## Supported Refreshable Configuration Changes
 The following are the sections that support applying the refreshed configuration
 changes.

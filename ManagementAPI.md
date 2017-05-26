@@ -11,7 +11,7 @@ For additional details see the [Spring Boot Actuator](https://docs.spring.io/spr
 
 ## Security
 The management api is ecured using Basic Authentication, for more details see
-[Configuration](./Configuration.md) documentation. The management endpoints are
+[Configuration](./Configuration) documentation. The management endpoints are
 exposed by default on a separate port (`13021`) on the `/manage` URL.
 
 ## Endpoints
