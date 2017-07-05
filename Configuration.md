@@ -40,7 +40,7 @@ security:
 
 #### gist service configuration
 
-##### gist repositories root Folder
+##### gist repositories root folder
 ```yaml
 gists:
   root: /var/rcloud-gist-service/gists/
@@ -73,6 +73,32 @@ gists:
     abc123: # key server for client_id abc123
       port: 5678 # different port, using all other defaults
 ```
+
+Whilst the service is running these changes will not be live until either the
+service is restarted or the service is told to reload its configuration
+(see [Configuration Reloading](./ConfigurationReloading)).
+
+##### gist collaborations
+The configuration allows for mapping of gist owners to other users who can
+access and get write access the owners gists. The following settings can be
+applied in the application.yml file.
+
+```yaml
+gists:
+  users:
+    collaborations:
+      james: # the username of the gist owner
+        - steve # a list of users who can access and change the owners gists
+        - angela
+      grace:
+        - david
+        - hannah
+        - evan
+```
+
+Whilst the service is running these changes will not be live until either the
+service is restarted or the service is told to reload its configuration
+(see [Configuration Reloading](./ConfigurationReloading)).
 
 ##### gist redirect
 The gist service can perform a redirect if necessary on a URL.
