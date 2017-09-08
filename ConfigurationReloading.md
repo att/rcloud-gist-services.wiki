@@ -8,7 +8,7 @@ If the `refresh` endpoint or the all management endpoints are disabled then
 the application must be restarted.
 
 The management endpoint is protected by Basic Authentication, see the
-[Configuration documentation](./Configuration) to how to configure the security
+[Configuration documentation](./Configuration#management-api-security) to how to configure the security
 around the [Management endpoints](./ManagementAPI). If the security is left
 unconfigured then the default user is `admin` and the password is newly
 generated each time by the service when it starts and written to the log file.
