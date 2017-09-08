@@ -25,7 +25,7 @@ curl -X GET  http://localhost:13021/manage
 
 
 | ID | Description | Secure | Enabled |
-|-|-|-|
+| -- | ----------- | ------ | ------- |
 | health | Shows application health information when the application is secure, a simple ‘status’ when accessed over an unauthenticated connection or full message details when authenticated. [docs](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html) | true | true |
 | env | Exposes properties from the application environment, including settings specified in the application configuration. [docs](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html) | true | true |
 | mappings | Displays a collated list of all request paths. [docs](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html) | true | true |

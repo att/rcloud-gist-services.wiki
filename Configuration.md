@@ -11,7 +11,7 @@ the settings are provided by Spring Boot but have been included here as they
 directly impact running the service.
 
 ### Configuring Port Numbers
-The Gist API and Management API by defailt run on different ports, the specific
+The Gist API and Management API by default run on different ports, the specific
 ports can be changed with the following configuration.
 
 #### gist api port
