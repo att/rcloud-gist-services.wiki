@@ -125,20 +125,29 @@ gists:
       realm: rcloud
       url: http://{host}:{port}/valid?token={token}&realm={realm}
       active: true
-   route:
+  route:
     redirect:
       from: '/login/*'
       to: 'http://example.com'
       copyparams: true
+  users:
+    collaborations:
+      james: # the username of the gist owner
+        - steve # a list of users who can access and change the owners gists
+        - angela
+      grace:
+        - david
+        - hannah
+        - evan
 ```
 
 For a complete reference to the application yaml file, see this
 [application.yml](https://github.com/att/rcloud-gist-services/blob/master/rcloud-gist-service/src/main/pkg/home/application.yml)
 
 ## Reloading configuration
-The service supports reloading certain parts of the configuration withou the
+The service supports reloading certain parts of the configuration without the
 need to restart the application, see
-[Configuration Reloading](./ConfigurationReloading.md).
+[Configuration Reloading](./ConfigurationReloading).
 
 ## General Spring Boot configuration options
 Spring Boot provides many configurations options out of the box. The full list

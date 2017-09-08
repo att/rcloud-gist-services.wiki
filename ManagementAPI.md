@@ -44,8 +44,6 @@ curl -X GET  http://localhost:13021/manage
 | auditevents | Exposes audit events information for the current application. [docs](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html) | true | true |
 | info | Basic information about the service. [docs](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html) | false | true |
 
-
-
 ## Disabling Management Endpoints
 It's possible to enable/disable some or all of the management endpoints.
 
