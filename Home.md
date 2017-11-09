@@ -10,6 +10,7 @@ GitHub Gist API for use with RCloud in place of GitHub.
 - [Configuration Reloading](./ConfigurationReloading)
 - [SSL Configuration](./SSL)
 - [Gist Endpoints](./GistAPI)
+- [Git Client Access](./GitClientAccess)
 - [Management Endpoints](./ManagementAPI)
 - [Technology Stack](./TechStack)
 - [Logging](./Logging)
