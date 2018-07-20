@@ -1,4 +1,4 @@
-This script is useful if metadata is lost and needs to be recovered.
+This script is useful if metadata is lost and needs to be recovered. The description and fork information is lost and will not be recovered. All notebooks will have the description `00 Recovered`.
 
 ```
 for path in `ls -l ?/?/?/*/gist.json | awk '$5 == 0 {print $9}'`; do
