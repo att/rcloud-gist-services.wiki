@@ -6,7 +6,7 @@ GitHub Gist API for use with RCloud in place of GitHub.
 ## Index
 - [Building The Software](./Build)
 - [Installation](./Installation)
-- [Environment Configuration](./EnvironmentConfiguration)
+- [Environment Configuration](./Environment Configuration)
 - [Configuration Options](./Configuration)
 - [Configuration Reloading](./ConfigurationReloading)
 - [SSL Configuration](./SSL)
