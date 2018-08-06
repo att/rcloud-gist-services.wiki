@@ -17,7 +17,7 @@ MIN_MEM=64m
 JAVA_OPTS="${JAVA_OPTS} -Xms${MIN_MEM} -Xmx${MAX_MEM}"
 
 # Increase maximum perm size for web base applications to 4x the default amount
-# http://wiki.apache.org/tomcat/FAQ/Memory http://wiki.apache.org/tomcat/FAQ/Memory
+# http://wiki.apache.org/tomcat/FAQ/Memoryhttp://wiki.apache.org/tomcat/FAQ/Memory
 JAVA_OPTS="${JAVA_OPTS} -XX:MaxPermSize=256m"
 
 # Reset the default stack size for threads to a lower value (by 1/10th original)
@@ -59,8 +59,7 @@ JAVA_OPTS="${JAVA_OPTS} -server"
 JAVA_OPTS="${JAVA_OPTS} -XX:+DisableExplicitGC"
 
 # LOG file is not in default location
-LOG_FOLDER=/var/log/rcloud-gistproxy-service
-
+LOG_FOLDER=/var/log/rcloud-gist-service
 ```
 
 ## Java Installation
