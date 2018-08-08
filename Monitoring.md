@@ -19,7 +19,7 @@ For detailed description of available metrics please refer to Spring Boot docume
 The metrics endpoint can be accessed using HTTP client, e.g. curl:
 
 ```
-curl -X GET -u admin:ff536266-2ba5-47cb-b934-742bdc95f846 http://localhost:13021/manage/metrics
+curl -X GET -u admin:secret http://localhost:13021/manage/metrics
 ```
 
 > Manage endpoints are protected using HTTP Basic Authentication, please refer to [Configuration](./Configuration) for details.
